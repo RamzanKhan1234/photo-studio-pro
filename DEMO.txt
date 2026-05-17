@@ -1,0 +1,22 @@
+DEMO VIDEO
+
+Photo Studio Pro – Offline Image Editor (Flutter)
+
+Demo Video Link:
+https://youtu.be/eNpkXkTWPXs?si=x3jhRiYBDZos692w
+
+The demo video shows:
+- App launch and home screen
+- Offline AI background removal feature
+- Real-time camera filters
+- Image resize functionality
+- Saving edited images to device storage
+
+Saved Files Location:
+Pictures/PhotoStudioPro
+
+Note:
+- The application works completely offline
+- No internet connection or online API is required
+- Saved images are always accessible via file manager
+- Gallery apps may take a moment to refresh and display new images

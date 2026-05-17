@@ -1,0 +1,124 @@
+PHOTO STUDIO PRO – OFFLINE IMAGE EDITOR (FLUTTER)
+DOCUMENTATION
+
+--------------------------------------------------
+1. INTRODUCTION
+--------------------------------------------------
+
+Photo Studio Pro is a Flutter-based offline image editing application.
+The app provides background removal, image resizing, and real-time camera filters.
+All features work completely offline and do not require any internet connection
+or online API services.
+
+This source code is designed for developers who want to publish the app
+on Google Play Store or resell/customize it.
+
+--------------------------------------------------
+2. KEY FEATURES
+--------------------------------------------------
+
+- Offline AI background remover (on-device processing)
+- Image resize with custom width and height
+- Real-time camera filters
+- Save edited images to device gallery
+- Modern and clean UI
+- Fully offline functionality
+- No ads, no analytics, no tracking
+- Easy to customize Flutter code
+
+--------------------------------------------------
+3. TECHNICAL DETAILS
+--------------------------------------------------
+
+Framework: Flutter (Dart)
+Minimum Android Version: Android SDK 21+
+Backend: None
+Internet Requirement: Not required
+API Usage: None (Offline processing only)
+
+--------------------------------------------------
+4. PROJECT SETUP
+--------------------------------------------------
+
+1. Extract the downloaded ZIP file
+2. Open the project folder in Android Studio or VS Code
+3. Run the following command to install dependencies:
+
+   flutter pub get
+
+4. Run the application on a connected device or emulator:
+
+   flutter run
+
+--------------------------------------------------
+5. BUILD APK & AAB
+--------------------------------------------------
+
+Generate Release APK:
+
+   flutter build apk --release
+
+APK Output Path:
+   build/app/outputs/flutter-apk/app-release.apk
+
+Generate Android App Bundle (AAB):
+
+   flutter build appbundle
+
+AAB Output Path:
+   build/app/outputs/bundle/release/app-release.aab
+
+NOTE:
+APK or AAB files are NOT required for Codecanyon upload.
+Only source code is provided to buyers.
+
+--------------------------------------------------
+6. FILE SAVE LOCATION
+--------------------------------------------------
+
+All processed images (background removed, resized, filtered)
+are saved in the following directory:
+
+   Pictures/PhotoStudioPro
+
+--------------------------------------------------
+7. PERMISSIONS
+--------------------------------------------------
+
+Camera Permission:
+Used for real-time camera filters.
+
+Storage / Media Permission:
+Used to save edited images to the device gallery.
+
+--------------------------------------------------
+8. PRIVACY POLICY
+--------------------------------------------------
+
+- The app works 100% offline
+- No internet permission is required
+- No user data is collected
+- No data is sent to any server
+- No third-party paid services are used
+
+--------------------------------------------------
+9. CUSTOMIZATION
+--------------------------------------------------
+
+Developers can easily:
+- Change app name and package ID
+- Modify UI colors and layout
+- Add new filters or features
+- Integrate ads or in-app purchases if needed
+
+--------------------------------------------------
+10. SUPPORT
+--------------------------------------------------
+
+For support, bug reports, or customization help,
+please contact through the Codecanyon item comments
+or the author profile page.
+
+--------------------------------------------------
+END OF DOCUMENTATION
+--------------------------------------------------
